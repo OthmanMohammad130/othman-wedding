@@ -28,7 +28,8 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0; background:var(--page); color:var(--ink); font-family:"Amiri",serif; text-align:center}
-.background-image: url('wedding.jpg');
+.{
+  background-image: url('DDD.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -38,6 +39,19 @@ body{margin:0; background:var(--page); color:var(--ink); font-family:"Amiri",ser
   align-items: center;
   padding: 20px;
   color: #5b4636;
+}
+
+.card{
+max-width: 750px;
+width: 100%;
+background: rgba(255, 255, 255, 0.1); /* شفافية تسمح بظهور الخلفية بوضوح */
+backdrop-filter: blur(4px);
+border-radius: 30px;
+padding: 40px 25px;
+box-shadow: 0 15px 40px rgba(0,0,0,.1);
+text-align: center;
+border: 1px solid rgba(255,255,255,0.6);
+}
 main{max-width:580px; margin:0 auto; padding:22px 16px 44px}
 .panel{position:relative; background:var(--panel); -webkit-backdrop-filter:blur(1.5px); backdrop-filter:blur(1.5px); border:1px solid var(--line); padding:34px 22px}
 .panel::before{content:""; position:absolute; inset:6px; border:1px solid var(--line); pointer-events:none}
