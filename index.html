@@ -3,31 +3,33 @@
 <head>
 <meta charset="utf-8">
 <title>دعوة زفاف عثمان الطواهية</title>
-<meta name="claude:search" content="دعوة زفاف أردنية إلكترونية تبدأ بآية قرآنية، فيها نص الدعوة وموعد الحفل في ديوان عشيرة الطواهية في قرية عيرا، وعدّاد تنازلي حي للأيام والساعات والدقائق والثواني، وزر يفتح موقع الديوان في خرائط جوجل، وتنتهي بدعاء مزخرف. خلفية رسم مائي للعروسين بين الزهور ولوحات شفافة للنص.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme: light;
-  --panel:rgba(251,248,239,.20); --ink:#1f3527; --muted:#3f5646; --accent:#7a5a1f; --g1:#6b4d14; --g2:#a98433; --line:rgba(122,90,31,.55);
+  --page:#f4f1e8;
+  --panel:rgba(251,248,239,.64); --ink:#1f3527; --muted:#3f5646; --accent:#7a5a1f; --g1:#6b4d14; --g2:#a98433; --line:rgba(122,90,31,.55);
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     color-scheme: dark;
-    --panel:rgba(14,28,20,.50); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
+    --page:#16241b;
+    --panel:rgba(14,28,20,.62); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
   }
 }
 :root[data-theme="dark"]{
   color-scheme: dark;
-  --panel:rgba(14,28,20,.50); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
+  --page:#16241b;
+  --panel:rgba(14,28,20,.62); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0; background:#f4f1e8; color:var(--ink); font-family:"Amiri",serif; text-align:center}
-.bg{background-image: url('wedding.jpeg');
-    main{max-width:580px; margin:0 auto; padding:22px 16px 44px}
+body{margin:0; background:var(--page); color:var(--ink); font-family:"Amiri",serif; text-align:center}
+.bg{position:fixed; inset:0; z-index:-1; background:var(--page) url(wedding.jpeg) center 35%/cover no-repeat}
+main{max-width:580px; margin:0 auto; padding:22px 16px 44px}
 .panel{position:relative; background:var(--panel); -webkit-backdrop-filter:blur(1.5px); backdrop-filter:blur(1.5px); border:1px solid var(--line); padding:34px 22px}
 .panel::before{content:""; position:absolute; inset:6px; border:1px solid var(--line); pointer-events:none}
 .gap{height:46vh; min-height:260px}
@@ -66,7 +68,7 @@ body{margin:0; background:#f4f1e8; color:var(--ink); font-family:"Amiri",serif; 
     <circle cx="82" cy="9" r="1.8" fill="currentColor"/><circle cx="118" cy="9" r="1.8" fill="currentColor"/>
   </symbol>
 </svg>
-<div class="bg" role="img" aria-label="رسم مائي لعروسين بين الزهور"></div>
+<div class="bg"></div>
 <main>
   <section class="panel">
     <p class="bismillah gold">بسم الله الرحمن الرحيم</p>
@@ -111,13 +113,11 @@ body{margin:0; background:#f4f1e8; color:var(--ink); font-family:"Amiri",serif; 
 </main>
 
 <script>
-// ===== عدّل هذه البيانات فقط =====
 var CONFIG = {
-  start: "2026-12-31T18:00:00+03:00", // بداية الحفل بتوقيت الأردن
-  end:   "2026-12-31T20:00:00+03:00", // نهاية الحفل
+  start: "2026-12-31T18:00:00+03:00",
+  end:   "2026-12-31T20:00:00+03:00",
   mapUrl: "https://maps.app.goo.gl/5si5AN2dLC8keNDG9"
 };
-// =================================
 
 document.getElementById("map").href = CONFIG.mapUrl;
 
