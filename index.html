@@ -9,7 +9,7 @@
 :root{
   color-scheme: light;
   --page:#f4f1e8;
-  --panel:rgba(251,248,239,.64); --ink:#1f3527; --muted:#3f5646; --accent:#7a5a1f; --g1:#6b4d14; --g2:#a98433; --line:rgba(122,90,31,.55);
+  --panel:rgba(251,248,239,.20); --ink:#1f3527; --muted:#3f5646; --accent:#7a5a1f; --g1:#6b4d14; --g2:#a98433; --line:rgba(122,90,31,.55);
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
@@ -17,44 +17,18 @@
   :root:not([data-theme="light"]){
     color-scheme: dark;
     --page:#16241b;
-    --panel:rgba(14,28,20,.62); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
+    --panel:rgba(14,28,20,.50); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
   }
 }
 :root[data-theme="dark"]{
   color-scheme: dark;
   --page:#16241b;
-  --panel:rgba(14,28,20,.62); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
+  --panel:rgba(14,28,20,.50); --ink:#f6f0e2; --muted:#d3dcd4; --accent:#e2be72; --g1:#e9c97f; --g2:#c79c45; --line:rgba(226,190,114,.55);
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0; background:var(--page); color:var(--ink); font-family:"Amiri",serif; text-align:center}
-.{
- {
-  background-image: url('wedding.jepg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-  color: #5b4636;
-}
-
-.card{
-max-width: 750px;
-width: 100%;
-background: rgba(255, 255, 255, 0.1); /* شفافية تسمح بظهور الخلفية بوضوح */
-backdrop-filter: blur(4px);
-border-radius: 30px;
-padding: 40px 25px;
-box-shadow: 0 15px 40px rgba(0,0,0,.1);
-text-align: center;
-border: 1px solid rgba(255,255,255,0.6);
-}
-}
-
+.bg{position:fixed; inset:0; z-index:-1; background:var(--page) url(wedding.jpeg) center 35%/cover no-repeat}
 main{max-width:580px; margin:0 auto; padding:22px 16px 44px}
 .panel{position:relative; background:var(--panel); -webkit-backdrop-filter:blur(1.5px); backdrop-filter:blur(1.5px); border:1px solid var(--line); padding:34px 22px}
 .panel::before{content:""; position:absolute; inset:6px; border:1px solid var(--line); pointer-events:none}
